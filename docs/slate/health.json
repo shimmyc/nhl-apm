@@ -1,27 +1,17 @@
 {
- "generated_utc": "2026-11-30T00:00:34Z",
- "last_run_utc": "2026-11-30T00:00:34Z",
+ "generated_utc": "2026-11-30T01:00:23Z",
+ "last_run_utc": "2026-11-30T01:00:23Z",
  "last_run_ok": true,
- "last_success_utc": "2026-11-30T00:00:34Z",
+ "last_success_utc": "2026-11-30T01:00:23Z",
  "steps": {
   "odds": {
-   "at": "2026-11-30T00:00:24Z",
+   "at": "2026-11-30T01:00:23Z",
    "detail": "morning 0 logged (0 with DK); pregame 0 logged (0 with DK)",
    "ok": true
-  },
-  "recheck": {
-   "at": "2026-11-30T00:00:34Z",
-   "detail": "recheck: 1 boxscores re-fetched, 1 changed, 2 rows re-graded, 0 results flipped (2026020427 (2026-11-28): 1 sog, 1 saves; 2 re-graded)",
-   "ok": true
-  },
-  "slate": {
-   "ok": true,
-   "detail": "published with this health update",
-   "at": "2026-11-30T00:00:34Z"
   }
  },
  "last_snapshot_utc": "2026-11-29T21:40:16Z",
- "last_slate_utc": "2026-11-30T00:00:34Z",
+ "last_slate_utc": "2026-11-30T00:00:36Z",
  "games_today": [
   {
    "start_utc": "2026-11-29T19:10:00Z",
