@@ -1,31 +1,73 @@
 {
- "generated_utc": "2026-11-30T15:00:46Z",
- "last_run_utc": "2026-11-30T15:00:46Z",
+ "generated_utc": "2026-11-30T16:00:40Z",
+ "last_run_utc": "2026-11-30T16:00:40Z",
  "last_run_ok": true,
- "last_success_utc": "2026-11-30T15:00:46Z",
+ "last_success_utc": "2026-11-30T16:00:40Z",
  "steps": {
   "odds": {
-   "at": "2026-11-30T15:00:25Z",
-   "detail": "pregame 0 logged (0 with DK)",
+   "at": "2026-11-30T16:00:33Z",
+   "detail": "morning 6 logged (6 with DK); pregame 0 logged (0 with DK)",
+   "ok": true
+  },
+  "recheck": {
+   "at": "2026-11-30T16:00:40Z",
+   "detail": "recheck: 1 boxscores re-fetched, 0 changed, 0 rows re-graded, 0 results flipped; 1 games registered",
    "ok": true
   },
   "slate": {
    "ok": true,
    "detail": "published with this health update",
-   "at": "2026-11-30T15:00:46Z"
+   "at": "2026-11-30T16:00:40Z"
   }
  },
- "last_snapshot_utc": "2026-11-29T21:40:16Z",
- "last_slate_utc": "2026-11-30T15:00:46Z",
- "games_today": [],
+ "last_snapshot_utc": "2026-11-30T16:00:32Z",
+ "last_slate_utc": "2026-11-30T16:00:40Z",
+ "games_today": [
+  {
+   "start_utc": "2026-11-30T18:10:00Z",
+   "game": "Ottawa Senators @ Nashville Predators",
+   "morning": true,
+   "pregame": false
+  },
+  {
+   "start_utc": "2026-12-01T00:09:00Z",
+   "game": "Carolina Hurricanes @ New York Rangers",
+   "morning": true,
+   "pregame": false
+  },
+  {
+   "start_utc": "2026-12-01T00:10:00Z",
+   "game": "Columbus Blue Jackets @ Pittsburgh Penguins",
+   "morning": true,
+   "pregame": false
+  },
+  {
+   "start_utc": "2026-12-01T00:39:00Z",
+   "game": "Philadelphia Flyers @ Toronto Maple Leafs",
+   "morning": true,
+   "pregame": false
+  },
+  {
+   "start_utc": "2026-12-01T00:40:00Z",
+   "game": "Chicago Blackhawks @ Winnipeg Jets",
+   "morning": true,
+   "pregame": false
+  },
+  {
+   "start_utc": "2026-12-01T02:40:00Z",
+   "game": "Montr\u00e9al Canadiens @ Utah Mammoth",
+   "morning": true,
+   "pregame": false
+  }
+ ],
  "credits": {
-  "remaining": 93,
-  "used": 407,
-  "as_of": "2026-11-29T21:40:16Z",
+  "remaining": 87,
+  "used": 413,
+  "as_of": "2026-11-30T16:00:32Z",
   "reset": "2026-12-01",
   "games_left": 1,
-  "needed": 2,
-  "usable": 68,
+  "needed": 1,
+  "usable": 62,
   "floor": 25,
   "runs_out": null,
   "assumed_full": false
