@@ -1,36 +1,86 @@
 {
- "generated_utc": "2026-12-01T15:01:17Z",
- "last_run_utc": "2026-12-01T15:01:17Z",
+ "generated_utc": "2026-12-01T16:00:50Z",
+ "last_run_utc": "2026-12-01T16:00:50Z",
  "last_run_ok": true,
- "last_success_utc": "2026-12-01T15:01:17Z",
+ "last_success_utc": "2026-12-01T16:00:50Z",
  "steps": {
   "odds": {
-   "at": "2026-12-01T15:00:31Z",
-   "detail": "pregame 0 logged (0 with DK)",
-   "ok": true
-  },
-  "recheck": {
-   "at": "2026-12-01T15:01:17Z",
-   "detail": "recheck: 1 boxscores re-fetched, 0 changed, 0 rows re-graded, 0 results flipped",
+   "at": "2026-12-01T16:00:39Z",
+   "detail": "morning 9 logged (9 with DK); pregame 0 logged (0 with DK)",
    "ok": true
   },
   "slate": {
    "ok": true,
    "detail": "published with this health update",
-   "at": "2026-12-01T15:01:17Z"
+   "at": "2026-12-01T16:00:50Z"
   }
  },
- "last_snapshot_utc": "2026-12-01T02:20:15Z",
- "last_slate_utc": "2026-12-01T15:01:17Z",
- "games_today": [],
+ "last_snapshot_utc": "2026-12-01T16:00:38Z",
+ "last_slate_utc": "2026-12-01T16:00:50Z",
+ "games_today": [
+  {
+   "start_utc": "2026-12-02T00:10:00Z",
+   "game": "Calgary Flames @ Detroit Red Wings",
+   "morning": true,
+   "pregame": false
+  },
+  {
+   "start_utc": "2026-12-02T00:10:00Z",
+   "game": "Vancouver Canucks @ Washington Capitals",
+   "morning": true,
+   "pregame": false
+  },
+  {
+   "start_utc": "2026-12-02T00:10:00Z",
+   "game": "Florida Panthers @ New York Islanders",
+   "morning": true,
+   "pregame": false
+  },
+  {
+   "start_utc": "2026-12-02T00:40:00Z",
+   "game": "San Jose Sharks @ New Jersey Devils",
+   "morning": true,
+   "pregame": false
+  },
+  {
+   "start_utc": "2026-12-02T01:10:00Z",
+   "game": "Colorado Avalanche @ Boston Bruins",
+   "morning": true,
+   "pregame": false
+  },
+  {
+   "start_utc": "2026-12-02T01:10:00Z",
+   "game": "Buffalo Sabres @ Edmonton Oilers",
+   "morning": true,
+   "pregame": false
+  },
+  {
+   "start_utc": "2026-12-02T02:50:00Z",
+   "game": "Dallas Stars @ Seattle Kraken",
+   "morning": true,
+   "pregame": false
+  },
+  {
+   "start_utc": "2026-12-02T03:10:00Z",
+   "game": "Vegas Golden Knights @ Los Angeles Kings",
+   "morning": true,
+   "pregame": false
+  },
+  {
+   "start_utc": "2026-12-02T03:10:00Z",
+   "game": "Minnesota Wild @ Anaheim Ducks",
+   "morning": true,
+   "pregame": false
+  }
+ ],
  "credits": {
-  "remaining": 497,
-  "used": 3,
-  "as_of": "2026-12-01T02:20:15Z",
+  "remaining": 488,
+  "used": 12,
+  "as_of": "2026-12-01T16:00:38Z",
   "reset": "2027-01-01",
   "games_left": 212,
-  "needed": 424,
-  "usable": 472,
+  "needed": 415,
+  "usable": 463,
   "floor": 25,
   "runs_out": null,
   "assumed_full": false
