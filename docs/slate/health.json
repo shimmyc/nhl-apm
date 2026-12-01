@@ -1,17 +1,22 @@
 {
- "generated_utc": "2026-12-01T01:20:17Z",
- "last_run_utc": "2026-12-01T01:20:17Z",
+ "generated_utc": "2026-12-01T02:20:27Z",
+ "last_run_utc": "2026-12-01T02:20:27Z",
  "last_run_ok": true,
- "last_success_utc": "2026-12-01T01:20:17Z",
+ "last_success_utc": "2026-12-01T02:20:27Z",
  "steps": {
   "odds": {
-   "at": "2026-12-01T01:20:17Z",
-   "detail": "morning 0 logged (0 with DK); pregame 0 logged (0 with DK)",
+   "at": "2026-12-01T02:20:16Z",
+   "detail": "morning 0 logged (0 with DK); pregame 1 logged (1 with DK)",
    "ok": true
+  },
+  "slate": {
+   "ok": true,
+   "detail": "published with this health update",
+   "at": "2026-12-01T02:20:27Z"
   }
  },
- "last_snapshot_utc": "2026-12-01T00:20:19Z",
- "last_slate_utc": "2026-12-01T00:20:44Z",
+ "last_snapshot_utc": "2026-12-01T02:20:15Z",
+ "last_slate_utc": "2026-12-01T02:20:27Z",
  "games_today": [
   {
    "start_utc": "2026-11-30T18:10:00Z",
@@ -47,17 +52,17 @@
    "start_utc": "2026-12-01T02:40:00Z",
    "game": "Montr\u00e9al Canadiens @ Utah Mammoth",
    "morning": true,
-   "pregame": false
+   "pregame": true
   }
  ],
  "credits": {
-  "remaining": 498,
-  "used": 2,
-  "as_of": "2026-12-01T00:20:19Z",
+  "remaining": 497,
+  "used": 3,
+  "as_of": "2026-12-01T02:20:15Z",
   "reset": "2027-01-01",
   "games_left": 212,
-  "needed": 423,
-  "usable": 473,
+  "needed": 422,
+  "usable": 472,
   "floor": 25,
   "runs_out": null,
   "assumed_full": false
