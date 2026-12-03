@@ -1,17 +1,22 @@
 {
- "generated_utc": "2026-12-03T01:40:19Z",
- "last_run_utc": "2026-12-03T01:40:19Z",
+ "generated_utc": "2026-12-03T02:20:30Z",
+ "last_run_utc": "2026-12-03T02:20:30Z",
  "last_run_ok": true,
- "last_success_utc": "2026-12-03T01:40:19Z",
+ "last_success_utc": "2026-12-03T02:20:30Z",
  "steps": {
   "odds": {
-   "at": "2026-12-03T01:40:18Z",
-   "detail": "morning 0 logged (0 with DK); pregame 0 logged (0 with DK)",
+   "at": "2026-12-03T02:20:20Z",
+   "detail": "morning 0 logged (0 with DK); pregame 1 logged (1 with DK)",
    "ok": true
+  },
+  "slate": {
+   "ok": true,
+   "detail": "published with this health update",
+   "at": "2026-12-03T02:20:30Z"
   }
  },
- "last_snapshot_utc": "2026-12-03T00:40:17Z",
- "last_slate_utc": "2026-12-03T00:40:34Z",
+ "last_snapshot_utc": "2026-12-03T02:20:19Z",
+ "last_slate_utc": "2026-12-03T02:20:30Z",
  "games_today": [
   {
    "start_utc": "2026-12-03T00:40:00Z",
@@ -29,17 +34,17 @@
    "start_utc": "2026-12-03T02:40:00Z",
    "game": "Winnipeg Jets @ Utah Mammoth",
    "morning": true,
-   "pregame": false
+   "pregame": true
   }
  ],
  "credits": {
-  "remaining": 474,
-  "used": 26,
-  "as_of": "2026-12-03T00:40:17Z",
+  "remaining": 473,
+  "used": 27,
+  "as_of": "2026-12-03T02:20:19Z",
   "reset": "2027-01-01",
   "games_left": 200,
-  "needed": 399,
-  "usable": 449,
+  "needed": 398,
+  "usable": 448,
   "floor": 25,
   "runs_out": null,
   "assumed_full": false
