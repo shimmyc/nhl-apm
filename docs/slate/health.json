@@ -1,17 +1,22 @@
 {
- "generated_utc": "2026-12-06T23:00:23Z",
- "last_run_utc": "2026-12-06T23:00:23Z",
+ "generated_utc": "2026-12-06T23:40:33Z",
+ "last_run_utc": "2026-12-06T23:40:33Z",
  "last_run_ok": true,
- "last_success_utc": "2026-12-06T23:00:23Z",
+ "last_success_utc": "2026-12-06T23:40:33Z",
  "steps": {
   "odds": {
-   "at": "2026-12-06T23:00:23Z",
-   "detail": "morning 0 logged (0 with DK); pregame 0 logged (0 with DK)",
+   "at": "2026-12-06T23:40:21Z",
+   "detail": "morning 0 logged (0 with DK); pregame 2 logged (2 with DK)",
    "ok": true
+  },
+  "slate": {
+   "ok": true,
+   "detail": "published with this health update",
+   "at": "2026-12-06T23:40:33Z"
   }
  },
- "last_snapshot_utc": "2026-12-06T21:40:17Z",
- "last_slate_utc": "2026-12-06T22:00:42Z",
+ "last_snapshot_utc": "2026-12-06T23:40:20Z",
+ "last_slate_utc": "2026-12-06T23:40:33Z",
  "games_today": [
   {
    "start_utc": "2026-12-06T20:10:00Z",
@@ -29,13 +34,13 @@
    "start_utc": "2026-12-07T00:10:00Z",
    "game": "Ottawa Senators @ Montr\u00e9al Canadiens",
    "morning": true,
-   "pregame": false
+   "pregame": true
   },
   {
    "start_utc": "2026-12-07T00:10:00Z",
    "game": "Edmonton Oilers @ Chicago Blackhawks",
    "morning": true,
-   "pregame": false
+   "pregame": true
   },
   {
    "start_utc": "2026-12-07T01:10:00Z",
@@ -51,13 +56,13 @@
   }
  ],
  "credits": {
-  "remaining": 409,
-  "used": 91,
-  "as_of": "2026-12-06T21:40:17Z",
+  "remaining": 407,
+  "used": 93,
+  "as_of": "2026-12-06T23:40:20Z",
   "reset": "2027-01-01",
   "games_left": 170,
-  "needed": 336,
-  "usable": 384,
+  "needed": 334,
+  "usable": 382,
   "floor": 25,
   "runs_out": null,
   "assumed_full": false
