@@ -1,55 +1,23 @@
 {
- "generated_utc": "2026-12-07T03:40:15Z",
- "last_run_utc": "2026-12-07T03:40:15Z",
+ "generated_utc": "2026-12-07T15:00:56Z",
+ "last_run_utc": "2026-12-07T15:00:56Z",
  "last_run_ok": true,
- "last_success_utc": "2026-12-07T03:40:15Z",
+ "last_success_utc": "2026-12-07T15:00:56Z",
  "steps": {
   "odds": {
-   "at": "2026-12-07T03:40:15Z",
-   "detail": "morning 0 logged (0 with DK); pregame 0 logged (0 with DK)",
+   "at": "2026-12-07T15:00:24Z",
+   "detail": "pregame 0 logged (0 with DK)",
    "ok": true
+  },
+  "slate": {
+   "ok": true,
+   "detail": "published with this health update",
+   "at": "2026-12-07T15:00:56Z"
   }
  },
  "last_snapshot_utc": "2026-12-07T00:40:17Z",
- "last_slate_utc": "2026-12-07T00:40:33Z",
- "games_today": [
-  {
-   "start_utc": "2026-12-06T20:10:00Z",
-   "game": "San Jose Sharks @ Pittsburgh Penguins",
-   "morning": true,
-   "pregame": true
-  },
-  {
-   "start_utc": "2026-12-06T22:10:00Z",
-   "game": "Nashville Predators @ St Louis Blues",
-   "morning": true,
-   "pregame": true
-  },
-  {
-   "start_utc": "2026-12-07T00:10:00Z",
-   "game": "Ottawa Senators @ Montr\u00e9al Canadiens",
-   "morning": true,
-   "pregame": true
-  },
-  {
-   "start_utc": "2026-12-07T00:10:00Z",
-   "game": "Edmonton Oilers @ Chicago Blackhawks",
-   "morning": true,
-   "pregame": true
-  },
-  {
-   "start_utc": "2026-12-07T01:10:00Z",
-   "game": "Winnipeg Jets @ Anaheim Ducks",
-   "morning": true,
-   "pregame": true
-  },
-  {
-   "start_utc": "2026-12-07T01:10:00Z",
-   "game": "Buffalo Sabres @ Seattle Kraken",
-   "morning": true,
-   "pregame": true
-  }
- ],
+ "last_slate_utc": "2026-12-07T15:00:56Z",
+ "games_today": [],
  "credits": {
   "remaining": 405,
   "used": 95,
