@@ -1,22 +1,22 @@
 {
- "generated_utc": "2026-12-09T00:20:27Z",
- "last_run_utc": "2026-12-09T00:20:27Z",
+ "generated_utc": "2026-12-09T00:40:30Z",
+ "last_run_utc": "2026-12-09T00:40:30Z",
  "last_run_ok": true,
- "last_success_utc": "2026-12-09T00:20:27Z",
+ "last_success_utc": "2026-12-09T00:40:30Z",
  "steps": {
   "odds": {
-   "at": "2026-12-09T00:20:18Z",
-   "detail": "morning 0 logged (0 with DK); pregame 1 logged (1 with DK)",
+   "at": "2026-12-09T00:40:21Z",
+   "detail": "morning 0 logged (0 with DK); pregame 3 logged (3 with DK)",
    "ok": true
   },
   "slate": {
    "ok": true,
    "detail": "published with this health update",
-   "at": "2026-12-09T00:20:27Z"
+   "at": "2026-12-09T00:40:30Z"
   }
  },
- "last_snapshot_utc": "2026-12-09T00:20:17Z",
- "last_slate_utc": "2026-12-09T00:20:27Z",
+ "last_snapshot_utc": "2026-12-09T00:40:20Z",
+ "last_slate_utc": "2026-12-09T00:40:30Z",
  "games_today": [
   {
    "start_utc": "2026-12-09T00:07:00Z",
@@ -58,19 +58,19 @@
    "start_utc": "2026-12-09T01:08:00Z",
    "game": "Edmonton Oilers @ Minnesota Wild",
    "morning": true,
-   "pregame": false
+   "pregame": true
   },
   {
    "start_utc": "2026-12-09T01:09:00Z",
    "game": "Colorado Avalanche @ St Louis Blues",
    "morning": true,
-   "pregame": false
+   "pregame": true
   },
   {
    "start_utc": "2026-12-09T01:10:00Z",
    "game": "Nashville Predators @ Calgary Flames",
    "morning": true,
-   "pregame": false
+   "pregame": true
   },
   {
    "start_utc": "2026-12-09T03:10:00Z",
@@ -80,13 +80,13 @@
   }
  ],
  "credits": {
-  "remaining": 381,
-  "used": 119,
-  "as_of": "2026-12-09T00:20:17Z",
+  "remaining": 378,
+  "used": 122,
+  "as_of": "2026-12-09T00:40:20Z",
   "reset": "2027-01-01",
   "games_left": 152,
-  "needed": 298,
-  "usable": 356,
+  "needed": 297,
+  "usable": 353,
   "floor": 25,
   "runs_out": null,
   "assumed_full": false
