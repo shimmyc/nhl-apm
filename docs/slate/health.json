@@ -1,27 +1,27 @@
 {
- "generated_utc": "2026-12-09T21:00:47Z",
- "last_run_utc": "2026-12-09T21:00:47Z",
+ "generated_utc": "2026-12-09T21:40:29Z",
+ "last_run_utc": "2026-12-09T21:40:29Z",
  "last_run_ok": true,
- "last_success_utc": "2026-12-09T21:00:47Z",
+ "last_success_utc": "2026-12-09T21:40:29Z",
  "steps": {
   "odds": {
-   "at": "2026-12-09T21:00:26Z",
+   "at": "2026-12-09T21:40:18Z",
    "detail": "morning 0 logged (0 with DK); pregame 0 logged (0 with DK)",
    "ok": true
   },
   "recheck": {
-   "at": "2026-12-09T21:00:47Z",
-   "detail": "recheck: 5 boxscores re-fetched, 2 changed, 2 rows re-graded, 1 results flipped (2026020487 (2026-12-08): 2 sog, 2 saves, 1 starter; 2 re-graded; flipped: goalie ANA Lukas Dostal: starter unknown -> under (saves  -> 12); 2026020492 (2026-12-08): 2 sog; 0 re-graded)",
+   "at": "2026-12-09T21:40:29Z",
+   "detail": "recheck: 1 boxscores re-fetched, 0 changed, 0 rows re-graded, 0 results flipped",
    "ok": true
   },
   "slate": {
    "ok": true,
    "detail": "published with this health update",
-   "at": "2026-12-09T21:00:47Z"
+   "at": "2026-12-09T21:40:29Z"
   }
  },
  "last_snapshot_utc": "2026-12-09T16:00:34Z",
- "last_slate_utc": "2026-12-09T21:00:47Z",
+ "last_slate_utc": "2026-12-09T21:40:29Z",
  "games_today": [
   {
    "start_utc": "2026-12-10T00:10:00Z",
