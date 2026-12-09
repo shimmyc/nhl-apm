@@ -1,17 +1,22 @@
 {
- "generated_utc": "2026-12-09T01:40:17Z",
- "last_run_utc": "2026-12-09T01:40:17Z",
+ "generated_utc": "2026-12-09T02:40:39Z",
+ "last_run_utc": "2026-12-09T02:40:39Z",
  "last_run_ok": true,
- "last_success_utc": "2026-12-09T01:40:17Z",
+ "last_success_utc": "2026-12-09T02:40:39Z",
  "steps": {
   "odds": {
-   "at": "2026-12-09T01:40:17Z",
-   "detail": "morning 0 logged (0 with DK); pregame 0 logged (0 with DK)",
+   "at": "2026-12-09T02:40:20Z",
+   "detail": "morning 0 logged (0 with DK); pregame 1 logged (1 with DK)",
    "ok": true
+  },
+  "slate": {
+   "ok": true,
+   "detail": "published with this health update",
+   "at": "2026-12-09T02:40:39Z"
   }
  },
- "last_snapshot_utc": "2026-12-09T00:40:20Z",
- "last_slate_utc": "2026-12-09T00:40:36Z",
+ "last_snapshot_utc": "2026-12-09T02:40:19Z",
+ "last_slate_utc": "2026-12-09T02:40:39Z",
  "games_today": [
   {
    "start_utc": "2026-12-09T00:07:00Z",
@@ -71,17 +76,17 @@
    "start_utc": "2026-12-09T03:10:00Z",
    "game": "Seattle Kraken @ San Jose Sharks",
    "morning": true,
-   "pregame": false
+   "pregame": true
   }
  ],
  "credits": {
-  "remaining": 378,
-  "used": 122,
-  "as_of": "2026-12-09T00:40:20Z",
+  "remaining": 377,
+  "used": 123,
+  "as_of": "2026-12-09T02:40:19Z",
   "reset": "2027-01-01",
   "games_left": 152,
-  "needed": 303,
-  "usable": 353,
+  "needed": 302,
+  "usable": 352,
   "floor": 25,
   "runs_out": null,
   "assumed_full": false
