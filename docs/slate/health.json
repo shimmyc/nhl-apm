@@ -1,27 +1,17 @@
 {
- "generated_utc": "2026-12-11T21:00:54Z",
- "last_run_utc": "2026-12-11T21:00:54Z",
+ "generated_utc": "2026-12-11T22:00:22Z",
+ "last_run_utc": "2026-12-11T22:00:22Z",
  "last_run_ok": true,
- "last_success_utc": "2026-12-11T21:00:54Z",
+ "last_success_utc": "2026-12-11T22:00:22Z",
  "steps": {
   "odds": {
-   "at": "2026-12-11T21:00:31Z",
+   "at": "2026-12-11T22:00:22Z",
    "detail": "morning 0 logged (0 with DK); pregame 0 logged (0 with DK)",
    "ok": true
-  },
-  "recheck": {
-   "at": "2026-12-11T21:00:54Z",
-   "detail": "recheck: 8 boxscores re-fetched, 2 changed, 5 rows re-graded, 2 results flipped (2026020504 (2026-12-10): 1 sog, 1 saves; 2 re-graded; flipped: line Simon Nemec Over 1.5: loss -> win (SOG 1 -> 2); 2026020505 (2026-12-10): 2 sog, 2 saves; 3 re-graded; flipped: line Valeri Nichushkin Over 1.5: loss -> win (SOG 1 -> 2))",
-   "ok": true
-  },
-  "slate": {
-   "ok": true,
-   "detail": "published with this health update",
-   "at": "2026-12-11T21:00:54Z"
   }
  },
  "last_snapshot_utc": "2026-12-11T16:00:28Z",
- "last_slate_utc": "2026-12-11T21:00:54Z",
+ "last_slate_utc": "2026-12-11T21:00:59Z",
  "games_today": [
   {
    "start_utc": "2026-12-12T00:10:00Z",
