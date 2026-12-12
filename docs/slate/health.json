@@ -1,17 +1,22 @@
 {
- "generated_utc": "2026-12-12T23:00:22Z",
- "last_run_utc": "2026-12-12T23:00:22Z",
+ "generated_utc": "2026-12-12T23:40:40Z",
+ "last_run_utc": "2026-12-12T23:40:40Z",
  "last_run_ok": true,
- "last_success_utc": "2026-12-12T23:00:22Z",
+ "last_success_utc": "2026-12-12T23:40:40Z",
  "steps": {
   "odds": {
-   "at": "2026-12-12T23:00:22Z",
-   "detail": "morning 0 logged (0 with DK); pregame 0 logged (0 with DK)",
+   "at": "2026-12-12T23:40:21Z",
+   "detail": "morning 0 logged (0 with DK); pregame 5 logged (5 with DK)",
    "ok": true
+  },
+  "slate": {
+   "ok": true,
+   "detail": "published with this health update",
+   "at": "2026-12-12T23:40:40Z"
   }
  },
- "last_snapshot_utc": "2026-12-12T20:20:19Z",
- "last_slate_utc": "2026-12-12T21:00:47Z",
+ "last_snapshot_utc": "2026-12-12T23:40:20Z",
+ "last_slate_utc": "2026-12-12T23:40:40Z",
  "games_today": [
   {
    "start_utc": "2026-12-12T18:10:00Z",
@@ -41,31 +46,31 @@
    "start_utc": "2026-12-13T00:10:00Z",
    "game": "Florida Panthers @ Detroit Red Wings",
    "morning": true,
-   "pregame": false
+   "pregame": true
   },
   {
    "start_utc": "2026-12-13T00:10:00Z",
    "game": "Anaheim Ducks @ Buffalo Sabres",
    "morning": true,
-   "pregame": false
+   "pregame": true
   },
   {
    "start_utc": "2026-12-13T00:10:00Z",
    "game": "Edmonton Oilers @ Ottawa Senators",
    "morning": true,
-   "pregame": false
+   "pregame": true
   },
   {
    "start_utc": "2026-12-13T00:10:00Z",
    "game": "Vegas Golden Knights @ Toronto Maple Leafs",
    "morning": true,
-   "pregame": false
+   "pregame": true
   },
   {
    "start_utc": "2026-12-13T00:10:00Z",
    "game": "Utah Mammoth @ Chicago Blackhawks",
    "morning": true,
-   "pregame": false
+   "pregame": true
   },
   {
    "start_utc": "2026-12-13T01:10:00Z",
@@ -93,13 +98,13 @@
   }
  ],
  "credits": {
-  "remaining": 324,
-  "used": 176,
-  "as_of": "2026-12-12T20:20:19Z",
+  "remaining": 319,
+  "used": 181,
+  "as_of": "2026-12-12T23:40:20Z",
   "reset": "2027-01-01",
   "games_left": 130,
-  "needed": 251,
-  "usable": 299,
+  "needed": 246,
+  "usable": 294,
   "floor": 25,
   "runs_out": null,
   "assumed_full": false
