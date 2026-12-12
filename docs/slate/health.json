@@ -1,17 +1,22 @@
 {
- "generated_utc": "2026-12-12T01:40:17Z",
- "last_run_utc": "2026-12-12T01:40:17Z",
+ "generated_utc": "2026-12-12T02:40:33Z",
+ "last_run_utc": "2026-12-12T02:40:33Z",
  "last_run_ok": true,
- "last_success_utc": "2026-12-12T01:40:17Z",
+ "last_success_utc": "2026-12-12T02:40:33Z",
  "steps": {
   "odds": {
-   "at": "2026-12-12T01:40:16Z",
-   "detail": "morning 0 logged (0 with DK); pregame 0 logged (0 with DK)",
+   "at": "2026-12-12T02:40:20Z",
+   "detail": "morning 0 logged (0 with DK); pregame 1 logged (1 with DK)",
    "ok": true
+  },
+  "slate": {
+   "ok": true,
+   "detail": "published with this health update",
+   "at": "2026-12-12T02:40:33Z"
   }
  },
- "last_snapshot_utc": "2026-12-11T23:40:20Z",
- "last_slate_utc": "2026-12-11T23:40:35Z",
+ "last_snapshot_utc": "2026-12-12T02:40:19Z",
+ "last_slate_utc": "2026-12-12T02:40:33Z",
  "games_today": [
   {
    "start_utc": "2026-12-12T00:10:00Z",
@@ -35,17 +40,17 @@
    "start_utc": "2026-12-12T03:10:00Z",
    "game": "Los Angeles Kings @ San Jose Sharks",
    "morning": true,
-   "pregame": false
+   "pregame": true
   }
  ],
  "credits": {
-  "remaining": 342,
-  "used": 158,
-  "as_of": "2026-12-11T23:40:20Z",
+  "remaining": 341,
+  "used": 159,
+  "as_of": "2026-12-12T02:40:19Z",
   "reset": "2027-01-01",
   "games_left": 134,
-  "needed": 267,
-  "usable": 317,
+  "needed": 266,
+  "usable": 316,
   "floor": 25,
   "runs_out": null,
   "assumed_full": false
