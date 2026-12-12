@@ -1,31 +1,110 @@
 {
- "generated_utc": "2026-12-12T15:01:09Z",
- "last_run_utc": "2026-12-12T15:01:09Z",
+ "generated_utc": "2026-12-12T16:00:46Z",
+ "last_run_utc": "2026-12-12T16:00:46Z",
  "last_run_ok": true,
- "last_success_utc": "2026-12-12T15:01:09Z",
+ "last_success_utc": "2026-12-12T16:00:46Z",
  "steps": {
   "odds": {
-   "at": "2026-12-12T15:00:24Z",
-   "detail": "pregame 0 logged (0 with DK)",
+   "at": "2026-12-12T16:00:38Z",
+   "detail": "morning 13 logged (13 with DK); pregame 0 logged (0 with DK)",
    "ok": true
   },
   "slate": {
    "ok": true,
    "detail": "published with this health update",
-   "at": "2026-12-12T15:01:09Z"
+   "at": "2026-12-12T16:00:46Z"
   }
  },
- "last_snapshot_utc": "2026-12-12T02:40:19Z",
- "last_slate_utc": "2026-12-12T15:01:09Z",
- "games_today": [],
+ "last_snapshot_utc": "2026-12-12T16:00:37Z",
+ "last_slate_utc": "2026-12-12T16:00:46Z",
+ "games_today": [
+  {
+   "start_utc": "2026-12-12T18:10:00Z",
+   "game": "Montr\u00e9al Canadiens @ Columbus Blue Jackets",
+   "morning": true,
+   "pregame": false
+  },
+  {
+   "start_utc": "2026-12-12T18:10:00Z",
+   "game": "New Jersey Devils @ Boston Bruins",
+   "morning": true,
+   "pregame": false
+  },
+  {
+   "start_utc": "2026-12-12T20:40:00Z",
+   "game": "Pittsburgh Penguins @ Tampa Bay Lightning",
+   "morning": true,
+   "pregame": false
+  },
+  {
+   "start_utc": "2026-12-12T20:40:00Z",
+   "game": "Winnipeg Jets @ Minnesota Wild",
+   "morning": true,
+   "pregame": false
+  },
+  {
+   "start_utc": "2026-12-13T00:10:00Z",
+   "game": "Florida Panthers @ Detroit Red Wings",
+   "morning": true,
+   "pregame": false
+  },
+  {
+   "start_utc": "2026-12-13T00:10:00Z",
+   "game": "Anaheim Ducks @ Buffalo Sabres",
+   "morning": true,
+   "pregame": false
+  },
+  {
+   "start_utc": "2026-12-13T00:10:00Z",
+   "game": "Edmonton Oilers @ Ottawa Senators",
+   "morning": true,
+   "pregame": false
+  },
+  {
+   "start_utc": "2026-12-13T00:10:00Z",
+   "game": "Vegas Golden Knights @ Toronto Maple Leafs",
+   "morning": true,
+   "pregame": false
+  },
+  {
+   "start_utc": "2026-12-13T00:10:00Z",
+   "game": "Utah Mammoth @ Chicago Blackhawks",
+   "morning": true,
+   "pregame": false
+  },
+  {
+   "start_utc": "2026-12-13T01:10:00Z",
+   "game": "St Louis Blues @ Dallas Stars",
+   "morning": true,
+   "pregame": false
+  },
+  {
+   "start_utc": "2026-12-13T02:10:00Z",
+   "game": "Washington Capitals @ Colorado Avalanche",
+   "morning": true,
+   "pregame": false
+  },
+  {
+   "start_utc": "2026-12-13T03:10:00Z",
+   "game": "Vancouver Canucks @ Los Angeles Kings",
+   "morning": true,
+   "pregame": false
+  },
+  {
+   "start_utc": "2026-12-13T03:10:00Z",
+   "game": "Nashville Predators @ Seattle Kraken",
+   "morning": true,
+   "pregame": false
+  }
+ ],
  "credits": {
-  "remaining": 341,
-  "used": 159,
-  "as_of": "2026-12-12T02:40:19Z",
+  "remaining": 328,
+  "used": 172,
+  "as_of": "2026-12-12T16:00:37Z",
   "reset": "2027-01-01",
   "games_left": 134,
-  "needed": 268,
-  "usable": 316,
+  "needed": 255,
+  "usable": 303,
   "floor": 25,
   "runs_out": null,
   "assumed_full": false
