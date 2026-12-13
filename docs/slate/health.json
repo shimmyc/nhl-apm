@@ -1,27 +1,22 @@
 {
- "generated_utc": "2026-12-13T00:00:36Z",
- "last_run_utc": "2026-12-13T00:00:36Z",
+ "generated_utc": "2026-12-13T00:40:25Z",
+ "last_run_utc": "2026-12-13T00:40:25Z",
  "last_run_ok": true,
- "last_success_utc": "2026-12-13T00:00:36Z",
+ "last_success_utc": "2026-12-13T00:40:25Z",
  "steps": {
   "odds": {
-   "at": "2026-12-13T00:00:26Z",
-   "detail": "morning 0 logged (0 with DK); pregame 0 logged (0 with DK)",
-   "ok": true
-  },
-  "recheck": {
-   "at": "2026-12-13T00:00:36Z",
-   "detail": "recheck: 1 boxscores re-fetched, 0 changed, 0 rows re-graded, 0 results flipped; 2 games registered",
+   "at": "2026-12-13T00:40:18Z",
+   "detail": "morning 0 logged (0 with DK); pregame 1 logged (1 with DK)",
    "ok": true
   },
   "slate": {
    "ok": true,
    "detail": "published with this health update",
-   "at": "2026-12-13T00:00:36Z"
+   "at": "2026-12-13T00:40:25Z"
   }
  },
- "last_snapshot_utc": "2026-12-12T23:40:20Z",
- "last_slate_utc": "2026-12-13T00:00:36Z",
+ "last_snapshot_utc": "2026-12-13T00:40:17Z",
+ "last_slate_utc": "2026-12-13T00:40:25Z",
  "games_today": [
   {
    "start_utc": "2026-12-12T18:10:00Z",
@@ -81,7 +76,7 @@
    "start_utc": "2026-12-13T01:10:00Z",
    "game": "St Louis Blues @ Dallas Stars",
    "morning": true,
-   "pregame": false
+   "pregame": true
   },
   {
    "start_utc": "2026-12-13T02:10:00Z",
@@ -103,13 +98,13 @@
   }
  ],
  "credits": {
-  "remaining": 319,
-  "used": 181,
-  "as_of": "2026-12-12T23:40:20Z",
+  "remaining": 318,
+  "used": 182,
+  "as_of": "2026-12-13T00:40:17Z",
   "reset": "2027-01-01",
   "games_left": 121,
-  "needed": 228,
-  "usable": 294,
+  "needed": 237,
+  "usable": 293,
   "floor": 25,
   "runs_out": null,
   "assumed_full": false
