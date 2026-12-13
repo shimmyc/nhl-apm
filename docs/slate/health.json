@@ -1,22 +1,27 @@
 {
- "generated_utc": "2026-12-13T22:40:25Z",
- "last_run_utc": "2026-12-13T22:40:25Z",
+ "generated_utc": "2026-12-13T23:00:32Z",
+ "last_run_utc": "2026-12-13T23:00:32Z",
  "last_run_ok": true,
- "last_success_utc": "2026-12-13T22:40:25Z",
+ "last_success_utc": "2026-12-13T23:00:32Z",
  "steps": {
   "odds": {
-   "at": "2026-12-13T22:40:17Z",
-   "detail": "morning 0 logged (0 with DK); pregame 1 logged (1 with DK)",
+   "at": "2026-12-13T23:00:24Z",
+   "detail": "morning 0 logged (0 with DK); pregame 0 logged (0 with DK)",
+   "ok": true
+  },
+  "recheck": {
+   "at": "2026-12-13T23:00:32Z",
+   "detail": "recheck: 1 boxscores re-fetched, 0 changed, 0 rows re-graded, 0 results flipped",
    "ok": true
   },
   "slate": {
    "ok": true,
    "detail": "published with this health update",
-   "at": "2026-12-13T22:40:25Z"
+   "at": "2026-12-13T23:00:32Z"
   }
  },
  "last_snapshot_utc": "2026-12-13T22:40:16Z",
- "last_slate_utc": "2026-12-13T22:40:25Z",
+ "last_slate_utc": "2026-12-13T23:00:32Z",
  "games_today": [
   {
    "start_utc": "2026-12-13T18:10:00Z",
@@ -48,8 +53,8 @@
   "used": 191,
   "as_of": "2026-12-13T22:40:16Z",
   "reset": "2027-01-01",
-  "games_left": 120,
-  "needed": 236,
+  "games_left": 119,
+  "needed": 234,
   "usable": 284,
   "floor": 25,
   "runs_out": null,
