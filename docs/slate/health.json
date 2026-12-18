@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-18T18:40:25Z",
- "last_run_utc": "2026-12-18T18:40:25Z",
+ "generated_utc": "2026-12-18T19:40:23Z",
+ "last_run_utc": "2026-12-18T19:40:23Z",
  "last_run_ok": true,
- "last_success_utc": "2026-12-18T18:40:25Z",
+ "last_success_utc": "2026-12-18T19:40:23Z",
  "steps": {
   "odds": {
-   "at": "2026-12-18T18:40:24Z",
+   "at": "2026-12-18T19:40:22Z",
    "detail": "morning 0 logged (0 with DK); pregame 0 logged (0 with DK)",
    "ok": true
   }
