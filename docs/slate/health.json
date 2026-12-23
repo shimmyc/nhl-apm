@@ -1,85 +1,23 @@
 {
- "generated_utc": "2026-12-23T03:20:24Z",
- "last_run_utc": "2026-12-23T03:20:24Z",
+ "generated_utc": "2026-12-23T15:01:17Z",
+ "last_run_utc": "2026-12-23T15:01:17Z",
  "last_run_ok": true,
- "last_success_utc": "2026-12-23T03:20:24Z",
+ "last_success_utc": "2026-12-23T15:01:17Z",
  "steps": {
   "odds": {
-   "at": "2026-12-23T03:20:23Z",
-   "detail": "morning 0 logged (0 with DK); pregame 0 logged (0 with DK)",
+   "at": "2026-12-23T15:00:34Z",
+   "detail": "pregame 0 logged (0 with DK)",
    "ok": true
+  },
+  "slate": {
+   "ok": true,
+   "detail": "published with this health update",
+   "at": "2026-12-23T15:01:17Z"
   }
  },
  "last_snapshot_utc": "2026-12-23T02:20:23Z",
- "last_slate_utc": "2026-12-23T02:20:34Z",
- "games_today": [
-  {
-   "start_utc": "2026-12-23T00:07:00Z",
-   "game": "New Jersey Devils @ New York Rangers",
-   "morning": true,
-   "pregame": true
-  },
-  {
-   "start_utc": "2026-12-23T00:08:00Z",
-   "game": "Boston Bruins @ New York Islanders",
-   "morning": true,
-   "pregame": true
-  },
-  {
-   "start_utc": "2026-12-23T00:09:00Z",
-   "game": "Toronto Maple Leafs @ Detroit Red Wings",
-   "morning": true,
-   "pregame": true
-  },
-  {
-   "start_utc": "2026-12-23T00:10:00Z",
-   "game": "Buffalo Sabres @ Pittsburgh Penguins",
-   "morning": true,
-   "pregame": true
-  },
-  {
-   "start_utc": "2026-12-23T00:11:00Z",
-   "game": "Montr\u00e9al Canadiens @ Columbus Blue Jackets",
-   "morning": true,
-   "pregame": true
-  },
-  {
-   "start_utc": "2026-12-23T00:12:00Z",
-   "game": "St Louis Blues @ Tampa Bay Lightning",
-   "morning": true,
-   "pregame": true
-  },
-  {
-   "start_utc": "2026-12-23T01:08:00Z",
-   "game": "Los Angeles Kings @ Minnesota Wild",
-   "morning": true,
-   "pregame": true
-  },
-  {
-   "start_utc": "2026-12-23T01:09:00Z",
-   "game": "Winnipeg Jets @ Nashville Predators",
-   "morning": true,
-   "pregame": true
-  },
-  {
-   "start_utc": "2026-12-23T01:10:00Z",
-   "game": "Calgary Flames @ Dallas Stars",
-   "morning": true,
-   "pregame": true
-  },
-  {
-   "start_utc": "2026-12-23T02:39:20Z",
-   "game": "Vegas Golden Knights @ Anaheim Ducks",
-   "morning": true,
-   "pregame": true
-  },
-  {
-   "start_utc": "2026-12-23T02:40:00Z",
-   "game": "San Jose Sharks @ Seattle Kraken",
-   "morning": true,
-   "pregame": true
-  }
- ],
+ "last_slate_utc": "2026-12-23T15:01:17Z",
+ "games_today": [],
  "credits": {
   "remaining": 169,
   "used": 331,
