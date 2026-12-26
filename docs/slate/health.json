@@ -1,22 +1,22 @@
 {
- "generated_utc": "2026-12-26T22:40:29Z",
- "last_run_utc": "2026-12-26T22:40:29Z",
+ "generated_utc": "2026-12-26T23:40:38Z",
+ "last_run_utc": "2026-12-26T23:40:38Z",
  "last_run_ok": true,
- "last_success_utc": "2026-12-26T22:40:29Z",
+ "last_success_utc": "2026-12-26T23:40:38Z",
  "steps": {
   "odds": {
-   "at": "2026-12-26T22:40:23Z",
-   "detail": "morning 0 logged (0 with DK); pregame 1 logged (1 with DK)",
+   "at": "2026-12-26T23:40:32Z",
+   "detail": "morning 0 logged (0 with DK); pregame 6 logged (6 with DK)",
    "ok": true
   },
   "slate": {
    "ok": true,
    "detail": "published with this health update",
-   "at": "2026-12-26T22:40:29Z"
+   "at": "2026-12-26T23:40:38Z"
   }
  },
- "last_snapshot_utc": "2026-12-26T22:40:22Z",
- "last_slate_utc": "2026-12-26T22:40:29Z",
+ "last_snapshot_utc": "2026-12-26T23:40:31Z",
+ "last_slate_utc": "2026-12-26T23:40:38Z",
  "games_today": [
   {
    "start_utc": "2026-12-26T23:00:00Z",
@@ -28,37 +28,37 @@
    "start_utc": "2026-12-27T00:00:00Z",
    "game": "Detroit Red Wings @ Nashville Predators",
    "morning": true,
-   "pregame": false
+   "pregame": true
   },
   {
    "start_utc": "2026-12-27T00:00:00Z",
    "game": "New Jersey Devils @ Buffalo Sabres",
    "morning": true,
-   "pregame": false
+   "pregame": true
   },
   {
    "start_utc": "2026-12-27T00:00:00Z",
    "game": "Winnipeg Jets @ Minnesota Wild",
    "morning": true,
-   "pregame": false
+   "pregame": true
   },
   {
    "start_utc": "2026-12-27T00:00:00Z",
    "game": "Toronto Maple Leafs @ Montr\u00e9al Canadiens",
    "morning": true,
-   "pregame": false
+   "pregame": true
   },
   {
    "start_utc": "2026-12-27T00:00:00Z",
    "game": "New York Islanders @ Boston Bruins",
    "morning": true,
-   "pregame": false
+   "pregame": true
   },
   {
    "start_utc": "2026-12-27T00:00:00Z",
    "game": "Pittsburgh Penguins @ Carolina Hurricanes",
    "morning": true,
-   "pregame": false
+   "pregame": true
   },
   {
    "start_utc": "2026-12-27T01:00:00Z",
@@ -86,13 +86,13 @@
   }
  ],
  "credits": {
-  "remaining": 157,
-  "used": 343,
-  "as_of": "2026-12-26T22:40:22Z",
+  "remaining": 151,
+  "used": 349,
+  "as_of": "2026-12-26T23:40:31Z",
   "reset": "2027-01-01",
-  "games_left": 47,
-  "needed": 82,
-  "usable": 132,
+  "games_left": 46,
+  "needed": 76,
+  "usable": 126,
   "floor": 25,
   "runs_out": null,
   "assumed_full": false
